@@ -1,0 +1,128 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_0000015e56612db0 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0000015e56612f40 .scope module, "EX_MEM" "EX_MEM" 3 3;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "clk";
+    .port_info 1 /INPUT 1 "rst";
+    .port_info 2 /INPUT 32 "ex_alu_c";
+    .port_info 3 /INPUT 1 "ex_rf_we";
+    .port_info 4 /INPUT 2 "ex_rf_wsel";
+    .port_info 5 /INPUT 32 "ex_imm";
+    .port_info 6 /INPUT 32 "ex_pc4";
+    .port_info 7 /INPUT 5 "ex_wR";
+    .port_info 8 /INPUT 1 "ex_ram_we";
+    .port_info 9 /INPUT 3 "ex_dmem_op";
+    .port_info 10 /INPUT 32 "ex_rs2";
+    .port_info 11 /INPUT 1 "ex_have_inst";
+    .port_info 12 /OUTPUT 32 "mem_alu_c";
+    .port_info 13 /OUTPUT 1 "mem_rf_we";
+    .port_info 14 /OUTPUT 2 "mem_rf_wsel";
+    .port_info 15 /OUTPUT 32 "mem_imm";
+    .port_info 16 /OUTPUT 32 "mem_pc4";
+    .port_info 17 /OUTPUT 5 "mem_wR";
+    .port_info 18 /OUTPUT 1 "mem_ram_we";
+    .port_info 19 /OUTPUT 3 "mem_dmem_op";
+    .port_info 20 /OUTPUT 32 "mem_rs2";
+    .port_info 21 /OUTPUT 1 "mem_have_inst";
+o0000015e5664df78 .functor BUFZ 1, C4<z>; HiZ drive
+v0000015e5671c6e0_0 .net "clk", 0 0, o0000015e5664df78;  0 drivers
+o0000015e5664dfa8 .functor BUFZ 32, C4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v0000015e5671cb80_0 .net "ex_alu_c", 31 0, o0000015e5664dfa8;  0 drivers
+o0000015e5664dfd8 .functor BUFZ 3, C4<zzz>; HiZ drive
+v0000015e5671cc20_0 .net "ex_dmem_op", 2 0, o0000015e5664dfd8;  0 drivers
+o0000015e5664e008 .functor BUFZ 1, C4<z>; HiZ drive
+v0000015e56644bf0_0 .net "ex_have_inst", 0 0, o0000015e5664e008;  0 drivers
+o0000015e5664e038 .functor BUFZ 32, C4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v0000015e56644c90_0 .net "ex_imm", 31 0, o0000015e5664e038;  0 drivers
+o0000015e5664e068 .functor BUFZ 32, C4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v0000015e56644d30_0 .net "ex_pc4", 31 0, o0000015e5664e068;  0 drivers
+o0000015e5664e098 .functor BUFZ 1, C4<z>; HiZ drive
+v0000015e56644dd0_0 .net "ex_ram_we", 0 0, o0000015e5664e098;  0 drivers
+o0000015e5664e0c8 .functor BUFZ 1, C4<z>; HiZ drive
+v0000015e56644e70_0 .net "ex_rf_we", 0 0, o0000015e5664e0c8;  0 drivers
+o0000015e5664e0f8 .functor BUFZ 2, C4<zz>; HiZ drive
+v0000015e56644f10_0 .net "ex_rf_wsel", 1 0, o0000015e5664e0f8;  0 drivers
+o0000015e5664e128 .functor BUFZ 32, C4<zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz>; HiZ drive
+v0000015e56644fb0_0 .net "ex_rs2", 31 0, o0000015e5664e128;  0 drivers
+o0000015e5664e158 .functor BUFZ 5, C4<zzzzz>; HiZ drive
+v0000015e56645050_0 .net "ex_wR", 4 0, o0000015e5664e158;  0 drivers
+v0000015e566450f0_0 .var "mem_alu_c", 31 0;
+v0000015e56645190_0 .var "mem_dmem_op", 2 0;
+v0000015e56645230_0 .var "mem_have_inst", 0 0;
+v0000015e56695000_0 .var "mem_imm", 31 0;
+v0000015e566950a0_0 .var "mem_pc4", 31 0;
+v0000015e56695410_0 .var "mem_ram_we", 0 0;
+v0000015e56696090_0 .var "mem_rf_we", 0 0;
+v0000015e56695af0_0 .var "mem_rf_wsel", 1 0;
+v0000015e56695c30_0 .var "mem_rs2", 31 0;
+v0000015e56695cd0_0 .var "mem_wR", 4 0;
+o0000015e5664e368 .functor BUFZ 1, C4<z>; HiZ drive
+v0000015e56695190_0 .net "rst", 0 0, o0000015e5664e368;  0 drivers
+E_0000015e56635d50 .event posedge, v0000015e5671c6e0_0;
+    .scope S_0000015e56612f40;
+T_0 ;
+    %wait E_0000015e56635d50;
+    %load/vec4 v0000015e56695190_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_0.0, 8;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000015e566450f0_0, 0;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000015e56696090_0, 0;
+    %pushi/vec4 0, 0, 2;
+    %assign/vec4 v0000015e56695af0_0, 0;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000015e56695000_0, 0;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000015e566950a0_0, 0;
+    %pushi/vec4 0, 0, 5;
+    %assign/vec4 v0000015e56695cd0_0, 0;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000015e56695410_0, 0;
+    %pushi/vec4 0, 0, 3;
+    %assign/vec4 v0000015e56645190_0, 0;
+    %pushi/vec4 0, 0, 32;
+    %assign/vec4 v0000015e56695c30_0, 0;
+    %pushi/vec4 0, 0, 1;
+    %assign/vec4 v0000015e56645230_0, 0;
+    %jmp T_0.1;
+T_0.0 ;
+    %load/vec4 v0000015e5671cb80_0;
+    %assign/vec4 v0000015e566450f0_0, 0;
+    %load/vec4 v0000015e56644e70_0;
+    %assign/vec4 v0000015e56696090_0, 0;
+    %load/vec4 v0000015e56644f10_0;
+    %assign/vec4 v0000015e56695af0_0, 0;
+    %load/vec4 v0000015e56644c90_0;
+    %assign/vec4 v0000015e56695000_0, 0;
+    %load/vec4 v0000015e56644d30_0;
+    %assign/vec4 v0000015e566950a0_0, 0;
+    %load/vec4 v0000015e56645050_0;
+    %assign/vec4 v0000015e56695cd0_0, 0;
+    %load/vec4 v0000015e56644dd0_0;
+    %assign/vec4 v0000015e56695410_0, 0;
+    %load/vec4 v0000015e5671cc20_0;
+    %assign/vec4 v0000015e56645190_0, 0;
+    %load/vec4 v0000015e56644fb0_0;
+    %assign/vec4 v0000015e56695c30_0, 0;
+    %load/vec4 v0000015e56644bf0_0;
+    %assign/vec4 v0000015e56645230_0, 0;
+T_0.1 ;
+    %jmp T_0;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "EX_MEM.v";
